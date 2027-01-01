@@ -29,6 +29,17 @@ See it all in motion at **[naveendhaterwal.vercel.app](https://naveendhaterwal.v
 
 ## 🚀 Featured Projects
 
+### 🤖 Nosa: Nosana's AI support agent
+
+My internship work. Nosa answers the community's technical questions in Discord, and stays quiet when a team member is already helping.
+
+- **Long threads:** I added conversation summaries, so it keeps the point without rereading every message
+- **Screenshots:** I added image understanding, so an error in a picture can be read and answered like text
+- **Learning from ratings:** I built the feedback dashboard the team uses to review answers
+- **Stack:** TypeScript · AI SDK · PostgreSQL · Drizzle · Discord API · RAG
+
+[![About](https://img.shields.io/badge/Read_more-FF4A1C?style=for-the-badge)](https://naveendhaterwal.vercel.app/projects/nosa)
+
 ### 💸 SolUPI: pay any UPI QR with a Solana token
 
 <img src="assets/solupi-flow.svg" width="100%" alt="How a SolUPI payment works: scan the shop's QR, check the price and the token's safety, sign in your wallet, then the backend verifies it on-chain.">
@@ -45,6 +56,17 @@ Nearly every shop in India takes UPI, and almost none take crypto. SolUPI scans 
 [![Source](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/solupi-seeker)
 [![Demo](https://img.shields.io/badge/Live_Demo-FF4A1C?style=for-the-badge&logo=vercel&logoColor=white)](https://sol-upi-v3.vercel.app)
 
+### 🔍 Card Fraud Triage: learning what normal looks like
+
+Built in a team of five. It trains only on legitimate payments, then ranks new ones by how unusual they are.
+
+- **Fraud caught:** **75.7% → 81.1%** (56 to 60 of 74) within a 0.5% false-alarm budget, missing 22% fewer
+- **Ranking:** ROC-AUC **0.923 → 0.965**, and real fraud in the top 25 alerts **72% → 96%**
+- **Honest testing:** split by time to prevent leakage, with 95% bootstrap confidence intervals
+- **Stack:** Python · PyTorch · scikit-learn
+
+[![Source](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/Card_Fraud_Triage)
+
 ### 🧠 Credit Risk Engine: lending decisions with reasons
 
 Built in a team of four. Hard bank rules run first, three models score the applicant, and agents write the recommendation.
@@ -57,17 +79,6 @@ Built in a team of four. Hard bank rules run first, three models score the appli
 
 [![Source](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/AI-Powered-Credit-Risk-Engine)
 [![Demo](https://img.shields.io/badge/Live_Demo-FF4A1C?style=for-the-badge&logo=vercel&logoColor=white)](https://gen-ai-2.vercel.app/)
-
-### 🔍 Card Fraud Triage: learning what normal looks like
-
-Built in a team of five. It trains only on legitimate payments, then ranks new ones by how unusual they are.
-
-- **Fraud caught:** **75.7% → 81.1%** (56 to 60 of 74) within a 0.5% false-alarm budget, missing 22% fewer
-- **Ranking:** ROC-AUC **0.923 → 0.965**, and real fraud in the top 25 alerts **72% → 96%**
-- **Honest testing:** split by time to prevent leakage, with 95% bootstrap confidence intervals
-- **Stack:** Python · PyTorch · scikit-learn
-
-[![Source](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/Card_Fraud_Triage)
 
 ### 🧩 Nosana Skills: teach a coding agent to use GPUs
 
