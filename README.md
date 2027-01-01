@@ -1,36 +1,84 @@
 <div align="center">
 
-<!-- TYPING BANNER -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Naveen+Kumar;Full-Stack+%2B+AI+%2F+ML+Engineer;Building+at+the+intersection+of+AI+%26+Web3;Shipping+real+systems%2C+not+toy+projects)](https://git.io/typing-svg)
+<a href="https://naveendhaterwal.vercel.app"><img src="assets/hero.svg" width="100%" alt="Naveen Kumar, AI and full-stack engineer. Nosa turns a Discord question into an answer. SolUPI turns any UPI QR into a Solana devnet payment with a receipt. The Credit Risk Engine turns a loan application into a decision with reasons."></a>
 
 <br/>
 
-**Third-year Data Science student at Newton School of Technology.**  
-I build production systems that sit at the edge of AI, fintech, and decentralized infrastructure.  
-Not side projects — actual deployments with real users and real constraints.
-
-<br/>
+**I build AI agents, machine learning systems and Solana payments, and take them all the way to a working product.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveen-kumar-4217931ab/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://naveendhaterwal.vercel.app)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveen.kumar2024@nst.rishihood.edu.in)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naveendhaterwal)
-
-![Profile Views](https://komarev.com/ghpvc/?username=naveendhaterwal&color=00d4ff&style=flat-square&label=Profile+Views)
+[![Book a call](https://img.shields.io/badge/Book_a_call-FF4A1C?style=for-the-badge)](https://cal.com/naveen-dhaterwal-mwzhzf)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Naveen_dhterwal)
 
 </div>
 
 ---
 
-## ⚡ What I Build
+## 👋 Now
 
-I work across three domains that most engineers treat as separate disciplines:
+- **AI Intern at Nosana** since July 2026, working on Nosa, the AI support agent that answers the community's technical questions in Discord
+- **Building SolUPI**, an Android app that pays any UPI QR in India with a Solana token
+- **Third-year B.Tech Data Science student** at Newton School of Technology, Rishihood University
+- **Open-source contributor at Alby**, with four merged pull requests in Bitcoin Lightning tools
 
-- **AI Systems** — not just model wrappers. Ensemble ML pipelines, LangGraph agentic workflows, explainable underwriting decisions.
-- **Web3 / Blockchain** — decentralized fintech. Paying any UPI QR in India with a Solana token.
-- **Full-Stack Infrastructure** — the glue that makes it production-ready: FastAPI backends, PostgreSQL, Docker, CI/CD, cloud deployments.
+See it all in motion at **[naveendhaterwal.vercel.app](https://naveendhaterwal.vercel.app)**.
 
-AI Intern at **Nosana** since July 2026, working on Nosa, its AI support agent. Currently in my 3rd year of B.Tech (Data Science). Previously interned at Advith ITeC. Open source contributor at **Alby**, with four merged pull requests.
+---
+
+## 🚀 Featured Projects
+
+### 💸 SolUPI: pay any UPI QR with a Solana token
+
+<img src="assets/solupi-flow.svg" width="100%" alt="How a SolUPI payment works: scan the shop's QR, check the price and the token's safety, sign in your wallet, then the backend verifies it on-chain.">
+
+Nearly every shop in India takes UPI, and almost none take crypto. SolUPI scans the shop's own QR and pays from your wallet.
+
+- **One atomic transaction:** the token swap and the payment succeed together or not at all
+- **Verified on-chain:** the backend checks the signer, exact amounts and payment ID before marking anything paid
+- **Spend Guard:** checks a token's liquidity, holders and safety before you sign
+- **Status:** real Solana **devnet** transactions; the rupee payout to the shop is simulated
+- **Stack:** React Native · Expo · TypeScript · Express · PostgreSQL · Solana · Mobile Wallet Adapter
+
+[![Source](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/solupi-seeker)
+[![Demo](https://img.shields.io/badge/Live_Demo-FF4A1C?style=for-the-badge&logo=vercel&logoColor=white)](https://sol-upi-v3.vercel.app)
+
+### 🧠 Credit Risk Engine: lending decisions with reasons
+
+Built in a team of four. Hard bank rules run first, three models score the applicant, and agents write the recommendation.
+
+- **Calibrated ensemble:** logistic regression, random forest and gradient boosting in one weighted score
+- **Knows when it's unsure:** wide disagreement between the models is flagged for review
+- **Explained:** a LangGraph workflow looks up lending policies and recommends approve, reject or manual review
+- **Stack:** Python · FastAPI · scikit-learn · LangGraph · Groq · Qdrant · Next.js
+
+[![Source](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/AI-Powered-Credit-Risk-Engine)
+[![Demo](https://img.shields.io/badge/Live_Demo-FF4A1C?style=for-the-badge&logo=vercel&logoColor=white)](https://gen-ai-2.vercel.app/)
+
+### 🔍 Card Fraud Triage: learning what normal looks like
+
+Built in a team of five. It trains only on legitimate payments, then ranks new ones by how unusual they are.
+
+- **Result:** caught **60 of 74 frauds** within a 0.5% false-alarm budget, up from 56 with one model
+- **Honest testing:** split by time to prevent leakage, with 95% bootstrap confidence intervals
+- **Stack:** Python · PyTorch · scikit-learn
+
+[![Source](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/Card_Fraud_Triage)
+
+### 🧩 Nosana Skills: teach a coding agent to use GPUs
+
+One command installs 14 skills that show agents such as Claude Code and Cursor how to deploy and debug AI workloads on Nosana.
+
+```bash
+npx nos-skill@beta add-all nos
+```
+
+- **Tested widely:** every change builds on Linux, macOS and Windows, across three Node.js versions
+- **Stack:** TypeScript · Node.js · Zod · Next.js · GitHub Actions
+
+[![Source](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/nos-skill-npm)
+[![Demo](https://img.shields.io/badge/Live_Demo-FF4A1C?style=for-the-badge&logo=vercel&logoColor=white)](https://nosana-skill.vercel.app)
 
 ---
 
@@ -109,94 +157,30 @@ AI Intern at **Nosana** since July 2026, working on Nosa, its AI support agent. 
 
 ---
 
-## 🚀 Featured Projects
+## 🌍 Open Source
 
-### 🧠 AI-Powered Credit Risk Engine
-> *Replacing black-box lending decisions with transparent, auditable AI*
+Four merged pull requests to [Alby](https://github.com/getAlby)'s Bitcoin Lightning tools:
 
-Financial institutions reject or approve millions of loan applications through opaque models. This system changes that.
-
-- **Stack:** Python · FastAPI · LangGraph · Groq API · Logistic Regression · Random Forest · Gradient Boosting
-- **Architecture:** Weighted ensemble scoring across 3 models → FastAPI REST layer → LangGraph agentic workflow → LLM-generated, policy-compliant lending rationale
-- **Key insight:** Flags high-variance model disagreements for manual review — the system knows when it doesn't know
-- **Output:** Fully explainable underwriting decisions that a compliance officer can audit
-
-[![GitHub](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/AI-Powered-Credit-Risk-Engine)
-[![Demo](https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel)](https://gen-ai-2.vercel.app/)
-
----
-
-### 💸 SolUPI — Pay Any UPI QR with a Solana Token
-> *Scan, pay, done*
-
-Nearly every shop in India takes UPI, and almost none take crypto. SolUPI is an Android app that scans the shop's own QR and pays from your wallet.
-
-- **Stack:** React Native · Expo · TypeScript · Express · PostgreSQL · Solana · Mobile Wallet Adapter · CoinGecko API
-- **Architecture:** Scan QR → live price quote → one atomic Solana transaction → backend verifies the payment on-chain before marking it paid
-- **Spend Guard:** Checks a token's liquidity, holders and safety before you sign
-- **Status:** Payments are real Solana **devnet** transactions; the rupee payout to the shop is simulated
-
-[![GitHub](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/solupi-seeker)
-[![Demo](https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel)](https://sol-upi-v3.vercel.app)
-
----
-
-
-
-## 🏆 Achievements
-
-| | |
+| Project | What it does |
 |---|---|
-| ⚡ **Alby Open Source** | Four merged PRs in Bitcoin Lightning tools: [Hub #2069](https://github.com/getAlby/hub/pull/2069), [JS SDK #528](https://github.com/getAlby/js-sdk/pull/528), [JS SDK #524](https://github.com/getAlby/js-sdk/pull/524), [NWC Faucet #2](https://github.com/getAlby/nwc-faucet/pull/2) |
-| ⛏️ **Nosana Ecosystem** | Built Skill Marketplace + Nosana MCP for decentralized GPU infrastructure access |
-| 🧩 **LeetCode 1400+** | Consistent problem-solving — [Profile](https://leetcode.com/u/naveenkumar29052005/) |
-| 💻 **Codeforces 900+** | Competitive programming foundation — [Profile](https://codeforces.com/profile/naveenkumar2005) |
+| [Alby Hub #2069](https://github.com/getAlby/hub/pull/2069) | Lets subwallet transfers carry your own message |
+| [JS SDK #528](https://github.com/getAlby/js-sdk/pull/528) and [#524](https://github.com/getAlby/js-sdk/pull/524) | Connection strings checked up front, and one shared helper for payment hashes |
+| [NWC Faucet #2](https://github.com/getAlby/nwc-faucet/pull/2) | Sends test sats to any Lightning address |
 
 ---
 
-## 📅 Developer Journey
+## 📅 Journey
 
-```
-2021  ──── Class X: 94% · First lines of code
-2023  ──── Class XII: 90.2% · Getting serious about CS
-2024  ──── B.Tech (Data Science) · Newton School of Technology
-2025  ──── Full-Stack Internship @ Advith ITeC (React, MySQL, APIs)
-      ──── SolUPI: first version, a UPI-to-Solana on-ramp
-2026  ──── Open Source @ Alby: four merged PRs
-      ──── AI Credit Risk Engine: ensemble ML + LangGraph
-      ──── Nosana Skills: npm CLI + marketplace
-      ──── AI Internship @ Nosana
-      ──── SolUPI for Seeker: Android app on Solana devnet
-      ──── [ You are here ]
-```
+- **2024:** started B.Tech Data Science at Newton School of Technology
+- **2025:** full-stack internship at Advith ITeC, and the first version of SolUPI
+- **2026:** open source at Alby, Credit Risk Engine, Nosana Skills, **AI internship at Nosana**, Card Fraud Triage, and SolUPI for Android
 
----
-
-## 🎯 Current Focus
-
-- **Building:** Agentic AI systems using LangGraph + MCP for real decision pipelines
-- **Learning:** Rust for systems-level performance — exploring WebAssembly integration
-- **Exploring:** Decentralized AI compute (Nosana) and on-chain verifiable ML inference
-- **Open Source:** Active in Bitcoin Lightning (GetAlby) ecosystem
-
----
-
-## ⚡ Quick Facts
-
-- 🎓 3rd year B.Tech Data Science — Newton School of Technology, Rishihood University
-- 🏗️ I ship things. Both projects above are deployed and running.
-- 🌐 My work spans three stacks most engineers pick one from: AI/ML, Web3, Full-Stack
-- 🔬 Interested in the intersection of cryptographic proofs and ML model transparency
-- 📬 Open to: internships, open-source collaborations, and interesting technical problems
+Problem solving: [LeetCode](https://leetcode.com/u/naveenkumar29052005/) · [Codeforces](https://codeforces.com/profile/naveenkumar2005)
 
 ---
 
 <div align="center">
 
-**If you're building something at the edge of AI, fintech, or decentralized infra — let's talk.**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveen-kumar-4217931ab/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveen.kumar2024@nst.rishihood.edu.in)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://naveendhaterwal.vercel.app)
+**Building something with AI agents, ML or payments? [Let's talk](https://cal.com/naveen-dhaterwal-mwzhzf).**
 
 </div>
