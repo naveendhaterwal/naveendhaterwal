@@ -38,6 +38,7 @@ Nearly every shop in India takes UPI, and almost none take crypto. SolUPI scans 
 - **One atomic transaction:** the token swap and the payment succeed together or not at all
 - **Verified on-chain:** the backend checks the signer, exact amounts and payment ID before marking anything paid
 - **Spend Guard:** checks a token's liquidity, holders and safety before you sign
+- **Fast delivery:** **15 signed Android releases in 7 days** through GitHub Actions, with 141 passing backend tests
 - **Status:** real Solana **devnet** transactions; the rupee payout to the shop is simulated
 - **Stack:** React Native · Expo · TypeScript · Express · PostgreSQL · Solana · Mobile Wallet Adapter
 
@@ -48,7 +49,8 @@ Nearly every shop in India takes UPI, and almost none take crypto. SolUPI scans 
 
 Built in a team of four. Hard bank rules run first, three models score the applicant, and agents write the recommendation.
 
-- **Calibrated ensemble:** logistic regression, random forest and gradient boosting in one weighted score
+- **Ensemble:** ROC-AUC **0.74 → 0.81** over logistic regression alone, on 24,910 held-out loans
+- **Calibrated:** random forest's probability error (Brier score) cut by **40%**
 - **Knows when it's unsure:** wide disagreement between the models is flagged for review
 - **Explained:** a LangGraph workflow looks up lending policies and recommends approve, reject or manual review
 - **Stack:** Python · FastAPI · scikit-learn · LangGraph · Groq · Qdrant · Next.js
@@ -60,7 +62,8 @@ Built in a team of four. Hard bank rules run first, three models score the appli
 
 Built in a team of five. It trains only on legitimate payments, then ranks new ones by how unusual they are.
 
-- **Result:** caught **60 of 74 frauds** within a 0.5% false-alarm budget, up from 56 with one model
+- **Fraud caught:** **75.7% → 81.1%** (56 to 60 of 74) within a 0.5% false-alarm budget, missing 22% fewer
+- **Ranking:** ROC-AUC **0.923 → 0.965**, and real fraud in the top 25 alerts **72% → 96%**
 - **Honest testing:** split by time to prevent leakage, with 95% bootstrap confidence intervals
 - **Stack:** Python · PyTorch · scikit-learn
 
