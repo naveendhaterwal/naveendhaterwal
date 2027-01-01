@@ -5,7 +5,7 @@
 
 <br/>
 
-**Second-year CS student at Newton School of Technology.**  
+**Third-year Data Science student at Newton School of Technology.**  
 I build production systems that sit at the edge of AI, fintech, and decentralized infrastructure.  
 Not side projects — actual deployments with real users and real constraints.
 
@@ -27,10 +27,10 @@ Not side projects — actual deployments with real users and real constraints.
 I work across three domains that most engineers treat as separate disciplines:
 
 - **AI Systems** — not just model wrappers. Ensemble ML pipelines, LangGraph agentic workflows, explainable underwriting decisions.
-- **Web3 / Blockchain** — decentralized fintech. Bridging UPI fiat rails to Solana on-chain settlements trustlessly.
+- **Web3 / Blockchain** — decentralized fintech. Paying any UPI QR in India with a Solana token.
 - **Full-Stack Infrastructure** — the glue that makes it production-ready: FastAPI backends, PostgreSQL, Docker, CI/CD, cloud deployments.
 
-Currently in my 2nd year of B.Tech (Data Science). Interned at Advit Itec. Open source contributor under **Summer of Bitcoin 2025** at GetAlby.
+AI Intern at **Nosana** since July 2026, working on Nosa, its AI support agent. Currently in my 3rd year of B.Tech (Data Science). Previously interned at Advith ITeC. Open source contributor at **Alby**, with four merged pull requests.
 
 ---
 
@@ -126,18 +126,18 @@ Financial institutions reject or approve millions of loan applications through o
 
 ---
 
-### 💸 SolUPI — UPI-to-Solana On-Ramp
-> *Eliminating P2P risk from crypto on-ramps in emerging markets*
+### 💸 SolUPI — Pay Any UPI QR with a Solana Token
+> *Scan, pay, done*
 
-Getting USDC in India means trusting strangers on P2P platforms or paying centralized exchange premiums. SolUPI removes both problems.
+Nearly every shop in India takes UPI, and almost none take crypto. SolUPI is an Android app that scans the shop's own QR and pays from your wallet.
 
-- **Stack:** Next.js · TypeScript · Node.js · PostgreSQL · Solana Web3.js · JWT · Framer Motion
-- **Architecture:** User pays via UPI → automated RRN verification → trustless on-chain USDC settlement on Solana
-- **Non-custodial:** No one holds your funds at any stage of the transaction flow
-- **Production-deployed** on Vercel + Render with paginated order history and JWT auth
+- **Stack:** React Native · Expo · TypeScript · Express · PostgreSQL · Solana · Mobile Wallet Adapter · CoinGecko API
+- **Architecture:** Scan QR → live price quote → one atomic Solana transaction → backend verifies the payment on-chain before marking it paid
+- **Spend Guard:** Checks a token's liquidity, holders and safety before you sign
+- **Status:** Payments are real Solana **devnet** transactions; the rupee payout to the shop is simulated
 
-[![GitHub](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveenkumar29052006/SolUPI-V2)
-[![Demo](https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel)](https://sol-upi-v2.vercel.app/)
+[![GitHub](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/naveendhaterwal/solupi-seeker)
+[![Demo](https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel)](https://sol-upi-v3.vercel.app)
 
 ---
 
@@ -147,10 +147,10 @@ Getting USDC in India means trusting strangers on P2P platforms or paying centra
 
 | | |
 |---|---|
-| ☀️ **Summer of Bitcoin 2025** | Selected contributor at GetAlby — raised 6 PRs, 3 merged into Bitcoin Lightning ecosystem |
+| ⚡ **Alby Open Source** | Four merged PRs in Bitcoin Lightning tools: [Hub #2069](https://github.com/getAlby/hub/pull/2069), [JS SDK #528](https://github.com/getAlby/js-sdk/pull/528), [JS SDK #524](https://github.com/getAlby/js-sdk/pull/524), [NWC Faucet #2](https://github.com/getAlby/nwc-faucet/pull/2) |
 | ⛏️ **Nosana Ecosystem** | Built Skill Marketplace + Nosana MCP for decentralized GPU infrastructure access |
-| 🧩 **LeetCode 1400+** | Consistent problem-solving — [Profile](https://leetcode.com) |
-| 💻 **Codeforces 900+** | Competitive programming foundation — [Profile](https://codeforces.com) |
+| 🧩 **LeetCode 1400+** | Consistent problem-solving — [Profile](https://leetcode.com/u/naveenkumar29052005/) |
+| 💻 **Codeforces 900+** | Competitive programming foundation — [Profile](https://codeforces.com/profile/naveenkumar2005) |
 
 ---
 
@@ -160,11 +160,13 @@ Getting USDC in India means trusting strangers on P2P platforms or paying centra
 2021  ──── Class X: 94% · First lines of code
 2023  ──── Class XII: 90.2% · Getting serious about CS
 2024  ──── B.Tech (Data Science) · Newton School of Technology
-2025  ──── Full-Stack Internship @ Advit Itec (React, MySQL, APIs)
-      ──── Summer of Bitcoin 2025 · Open Source @ GetAlby
-      ──── SolUPI: UPI-to-Solana decentralized on-ramp (shipped)
-      ──── Nosana: Skill Marketplace + MCP (shipped)
-2026  ──── AI Credit Risk Engine: ensemble ML + LangGraph (shipped)
+2025  ──── Full-Stack Internship @ Advith ITeC (React, MySQL, APIs)
+      ──── SolUPI: first version, a UPI-to-Solana on-ramp
+2026  ──── Open Source @ Alby: four merged PRs
+      ──── AI Credit Risk Engine: ensemble ML + LangGraph
+      ──── Nosana Skills: npm CLI + marketplace
+      ──── AI Internship @ Nosana
+      ──── SolUPI for Seeker: Android app on Solana devnet
       ──── [ You are here ]
 ```
 
@@ -181,7 +183,7 @@ Getting USDC in India means trusting strangers on P2P platforms or paying centra
 
 ## ⚡ Quick Facts
 
-- 🎓 2nd year B.Tech Data Science — Newton School of Technology, Rishihood University
+- 🎓 3rd year B.Tech Data Science — Newton School of Technology, Rishihood University
 - 🏗️ I ship things. Both projects above are deployed and running.
 - 🌐 My work spans three stacks most engineers pick one from: AI/ML, Web3, Full-Stack
 - 🔬 Interested in the intersection of cryptographic proofs and ML model transparency
